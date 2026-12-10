@@ -1,0 +1,20 @@
+{
+  "name": "comm",
+  "package": "comm",
+  "version": "1.0.0",
+  "title": "مكتبة comm للغة APL",
+  "description": "مكتبة comm للغة APL. كلمات عربية للغة APL تلف حزمة comm.",
+  "entry": "comm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "comm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "comm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-comm"
+}
